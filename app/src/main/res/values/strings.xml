@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">נעילת פנים</string>
+    <string name="lock_title">%1$s נעולה</string>
+    <string name="prompt_title">אימות נדרש</string>
+    <string name="prompt_subtitle">זהה את עצמך כדי לפתוח את האפליקציה</string>
+    <string name="cancel">ביטול</string>
+</resources>
